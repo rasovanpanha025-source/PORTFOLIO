@@ -139,6 +139,9 @@
   html {
     font-size: 85%;
   }
+  .container{
+    margin-top: 0;
+  }
   .nav-items{
     padding: 3px 8px;
   }
