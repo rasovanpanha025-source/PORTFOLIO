@@ -23,6 +23,40 @@
   }
 }
 
+@media (max-width: 1242px) {
+  .container {
+    width: 90%;
+  }
+  .main-container {
+    flex-direction: column;
+    height: auto;
+    gap: 2rem;
+  }
+  .side-right-container {
+    display: none;
+  }
+  .intro {
+    text-align: center;
+  }
+  .intro-icon {
+    justify-content: center;
+  }
+  .gif {
+    display: none;
+  }
+  .skills-circle-container {
+    width: 420px;
+    height: 420px;
+  }
+  .profile-img-container {
+    width: 220px;
+    height: 220px;
+  }
+  .project-grid-container {
+    gap: 3rem 2rem;
+  }
+}
+
 /* Tablet and small desktops: stack main columns and make grids single-column */
 @media (max-width: 1024px) {
   html {
@@ -83,6 +117,19 @@
     gap: 1rem;
     padding: 1.5rem;
   }
+  .contact-section{
+    background-color: #181A18;
+  }
+  .contact-form,
+  .contact-info-card {
+    width: 100%;
+    padding: 1rem;
+    gap: 1rem;
+  }
+  .contact-info-card h3{
+    text-align: center;
+    margin-bottom: 1rem;
+  }
   .contact-form {
     display: none;
   }
@@ -114,8 +161,13 @@
   .circle-6,
   .circle-7,
   .circle-8 {
-    font-size: 11px;
+    display: none;
   }
+  .profile-img-container {
+    width: 250px;
+    height: 250px;
+  }
+
   .project-video,
   .product-card-review {
     height: auto;
@@ -155,13 +207,9 @@
   .circle-8 {
     display: none;
   }
-  .skills-circle-container{
-    /* width: 150px;
-    height: 150px; */
-  }
   .profile-img-container{
-    width: 200px;
-    height: 200px;
+    width: 250px;
+    height: 250px;
   }
   .main-container{
     gap: 0rem;
@@ -178,18 +226,34 @@
   .intro-icon i {
     font-size: 1.8rem;
   }
-  
   header {
     height: auto;
     padding: 0.5rem 0;
   }
+  .skill-section h2{
+    margin-bottom: 1rem;
+  }
+  .project-section{
+    padding: 2rem 1rem;
+  }
+  .project-section h2{
+    margin-bottom: 0rem;
+  }
   .project-number {
     font-size: 3rem;
+  }
+  .contact-section{
+    background-color: #181A18;
   }
   .contact-form,
   .contact-info-card {
     width: 100%;
     padding: 1rem;
+    gap: 1rem;
+  }
+  .contact-info-card h3{
+    text-align: center;
+    margin-bottom: 0rem;
   }
   .main-btn {
     padding: 12px 20px;
