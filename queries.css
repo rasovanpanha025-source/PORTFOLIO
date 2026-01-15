@@ -1,0 +1,204 @@
+/* Responsive breakpoints and overrides
+   - LG: <= 1280px (small laptop)
+   - MD: <= 1024px (tablet)
+   - SM: <= 768px (large phone / small tablet)
+   - XS: <= 480px (phones)
+*/
+
+/* Make containers more fluid on large screens */
+@media (max-width: 1280px) {
+  .container {
+    width: 90%;
+  }
+  .skills-circle-container {
+    width: 420px;
+    height: 420px;
+  }
+  .profile-img-container {
+    width: 220px;
+    height: 220px;
+  }
+  .project-grid-container {
+    gap: 3rem 2rem;
+  }
+}
+
+/* Tablet and small desktops: stack main columns and make grids single-column */
+@media (max-width: 1024px) {
+  html {
+    font-size: 95%;
+  }
+  .main-container {
+    flex-direction: column;
+    height: auto;
+    gap: 2rem;
+  }
+  .side-left-container,
+  .main-middle-container,
+  .side-right-container {
+    flex: unset;
+    width: 100%;
+    padding: 0 1rem;
+    margin-top: 1rem;
+    align-items: center;
+  }
+  .side-right-container {
+    display: none;
+  }
+  .intro {
+    text-align: center;
+  }
+  .intro-icon {
+    justify-content: center;
+  }
+  .gif {
+    display: none;
+  }
+  .skills-circle-container {
+    width: 380px;
+    height: 380px;
+  }
+  .product-card-container {
+    height: auto;
+    padding: 1.5rem;
+  }
+  .project-grid-container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .video-wrapper {
+    max-width: 100%;
+  }
+  .skill-section {
+    height: auto;
+  }
+  .skill-card-container {
+    justify-content: center;
+    gap: 1rem;
+  }
+  .contact-section {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.5rem;
+  }
+  .contact-form {
+    display: none;
+  }
+}
+
+/* Phones and small tablets: further scale elements */
+@media (max-width: 768px) {
+  html {
+    font-size: 90%;
+  }
+  .container {
+    width: 95%;
+  }
+  .skills-circle-container {
+    width: 300px;
+    height: 300px;
+  }
+  .profile-img-container {
+    width: 160px;
+    height: 160px;
+  }
+
+  /* reduce sizes and hide complex animations to improve performance */
+  .circle-1,
+  .circle-2,
+  .circle-3,
+  .circle-4,
+  .circle-5,
+  .circle-6,
+  .circle-7,
+  .circle-8 {
+    font-size: 11px;
+  }
+  .project-video,
+  .product-card-review {
+    height: auto;
+    width: 100%;
+  }
+  .nav-items-container {
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+  .nav-items a {
+    font-size: 0.95rem;
+    padding: 6px 10px;
+  }
+  .profile-paragraph {
+    font-size: 1.05rem;
+  }
+}
+
+/* Extra small: simple stacked layout, hide heavy decorations */
+@media (max-width: 480px) {
+  html {
+    font-size: 85%;
+  }
+  .nav-items{
+    padding: 3px 8px;
+  }
+  .circle-1,
+  .circle-2,
+  .circle-3,
+  .circle-4,
+  .circle-5,
+  .circle-6,
+  .circle-7,
+  .circle-8 {
+    display: none;
+  }
+  .skills-circle-container{
+    /* width: 150px;
+    height: 150px; */
+  }
+  .profile-img-container{
+    width: 200px;
+    height: 200px;
+  }
+  .main-container{
+    gap: 0rem;
+  }
+  .main-middle-section{
+    gap: 0rem;
+  }
+  .main-btn-container{
+    margin-top: 2rem;
+  }
+  .intro {
+    font-size: large;
+  }
+  .intro-icon i {
+    font-size: 1.8rem;
+  }
+  
+  header {
+    height: auto;
+    padding: 0.5rem 0;
+  }
+  .project-number {
+    font-size: 3rem;
+  }
+  .contact-form,
+  .contact-info-card {
+    width: 100%;
+    padding: 1rem;
+  }
+  .main-btn {
+    padding: 12px 20px;
+  }
+}
+
+/* Minor helpers for touch targets */
+@media (hover: none) and (pointer: coarse) {
+  .nav-items {
+    padding: 3px 8px;
+  }
+  .skill-card {
+    padding: 0.75rem;
+  }
+}

@@ -1,0 +1,99 @@
+/* ============ CIRCLE SKILLS SECTION ============ */
+
+/* Floating animations */
+ @keyframes float {
+    0%, 100% {
+        transform: translate(-50%, -50%) translateY(-200px) translateY(0px);
+    }
+    50% {
+        transform: translate(-50%, -50%) translateY(-200px) translateY(-12px);
+    }
+}
+
+@keyframes floatDiagonal1 {
+    0%, 100% {
+        transform: translate(-50%, -50%) translate(141px, -141px) translate(0px, 0px);
+    }
+    50% {
+        transform: translate(-50%, -50%) translate(141px, -141px) translate(-8px, -8px);
+    }
+}
+
+@keyframes floatHorizontal {
+    0%, 100% {
+        transform: translate(-50%, -50%) translateX(200px) translateX(0px);
+    }
+    50% {
+        transform: translate(-50%, -50%) translateX(200px) translateX(12px);
+    }
+}
+
+@keyframes floatDiagonal2 {
+    0%, 100% {
+        transform: translate(-50%, -50%) translate(141px, 141px) translate(0px, 0px);
+    }
+    50% {
+        transform: translate(-50%, -50%) translate(141px, 141px) translate(-8px, 8px);
+    }
+}
+
+@keyframes floatBottom {
+    0%, 100% {
+        transform: translate(-50%, -50%) translateY(200px) translateY(0px);
+    }
+    50% {
+        transform: translate(-50%, -50%) translateY(200px) translateY(12px);
+    }
+}
+
+@keyframes floatDiagonal3 {
+    0%, 100% {
+        transform: translate(-50%, -50%) translate(-141px, 141px) translate(0px, 0px);
+    }
+    50% {
+        transform: translate(-50%, -50%) translate(-141px, 141px) translate(8px, 8px);
+    }
+}
+
+@keyframes floatLeft {
+    0%, 100% {
+        transform: translate(-50%, -50%) translateX(-200px) translateX(0px);
+    }
+    50% {
+        transform: translate(-50%, -50%) translateX(-200px) translateX(-12px);
+    }
+}
+
+@keyframes floatDiagonal4 {
+    0%, 100% {
+        transform: translate(-50%, -50%) translate(-141px, -141px) translate(0px, 0px);
+    }
+    50% {
+        transform: translate(-50%, -50%) translate(-141px, -141px) translate(8px, -8px);
+    }
+}
+
+
+/* project entrance animation */
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.5);
+    }
+    to {
+        opacity: 1;
+    }
+}
+.circle-1 { animation: float 3s ease-in-out infinite, fadeInScale 0.5s ease 0.1s both; }
+.circle-2 { animation: floatDiagonal1 3.5s ease-in-out infinite, fadeInScale 0.5s ease 0.2s both; }
+.circle-3 { animation: floatHorizontal 4s ease-in-out infinite, fadeInScale 0.5s ease 0.3s both; }
+.circle-4 { animation: floatDiagonal2 3.2s ease-in-out infinite, fadeInScale 0.5s ease 0.4s both; }
+.circle-5 { animation: floatBottom 3.8s ease-in-out infinite, fadeInScale 0.5s ease 0.5s both; }
+.circle-6 { animation: floatDiagonal3 3.6s ease-in-out infinite, fadeInScale 0.5s ease 0.6s both; }
+.circle-7 { animation: floatLeft 4.2s ease-in-out infinite, fadeInScale 0.5s ease 0.7s both; }
+.circle-8 { animation: floatDiagonal4 3.4s ease-in-out infinite, fadeInScale 0.5s ease 0.8s both; }
+.profile-img-container { animation: fadeInScale 0.9s ease 0s both; }
+
+
+
+ 
